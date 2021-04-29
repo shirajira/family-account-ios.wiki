@@ -32,6 +32,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode バージョン確認]]
 - [[Xcode バージョン情報の設定方法]]
 - [[Xcode SceneDelegate を削除する]]
+- [[Xcode アプリのローカライズ]]
 
 ## **Swift Tips**
 
