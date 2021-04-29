@@ -14,7 +14,7 @@ $ touch .gitignore
 作成した `.gitignore` ファイルに以下ルールを記載する。  
 このルールに該当するファイルは以降コミットされなくなる。
 
-```
+```gitignore
 # Mac
 .DS_Store
 
