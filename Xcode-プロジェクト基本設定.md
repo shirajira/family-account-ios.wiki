@@ -110,4 +110,4 @@ App Store 審査提出時に使用していないことをいちいち回答し�
 
 ### **設定方法**
 
-**Edit Scheme... -> Archive -> Build Configuration** を Release にする。
+**Edit Scheme... -> Archive -> Build Configuration** を **Release** にする。
