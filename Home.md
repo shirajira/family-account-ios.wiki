@@ -30,6 +30,7 @@ Each page in this wiki is written in ONLY Japanese.
 ## **Xcode Tips**
 
 - [[Xcode バージョン確認]]
+- [[Xcode SceneDelegate を削除する]]
 
 ## **Swift Tips**
 
