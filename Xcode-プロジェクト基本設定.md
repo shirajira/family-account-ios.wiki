@@ -27,7 +27,9 @@ Xcode 左カラムにある **Project navigator -> Project name -> PROJECT** を
 
 **PROJECT -> Info -> Localizations** に，サポートする言語を設定する。  
 初期設定は英語のみ。  
-詳細については別記事にまとめる予定。
+
+関連  
+[[Xcode アプリのローカライズ]]
 
 ## **ターゲットの設定**
 
@@ -51,6 +53,24 @@ Xcode 左カラムにある **Project navigator -> Project name -> TARGETS -> Pr
 サポートするデバイス（iPhone, iPad, Mac）にチェックを入れる。
 
 Device Orientation にはサポートするデバイスの向きを設定する。
+
+## **テスト設定**
+
+関連  
+[[Xcode テスト環境を設定する]]
+
+## **SceneDelegate を削除する**
+
+**SceneDelegate** とは iOS 13 から実装された新しいライフサイクル。  
+これを活用すると，ひとつのアプリに対して複数のインスタンスを生成できるようになる。
+
+SceneDelegate の実装は任意であるため，複数起動を想定しないのであればいっそ削除してしまったほうがヘルシーな構成になる。  
+筆者は問答無用で削除している。
+
+関連  
+[[Xcode SceneDelegate を削除する]]
+
+ちなみに AppDelegate は必須。削除してはいけない。
 
 ## **ステージング環境を追加する**
 
