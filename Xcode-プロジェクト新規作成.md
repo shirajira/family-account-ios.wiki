@@ -14,7 +14,7 @@
 
 ## **本稿のゴール**
 
-空のアプリが起動するまで。
+空っぽのアプリが起動するまで。
 
 ## **操作手順**
 
@@ -34,9 +34,8 @@ Xcode を起動し，**Create a new Xcode project** を選択する。
 #### **Product Name**
 
 アプリの名称。  
-後述の Bundle Identifier に用いられるので，アルファベットを用いるのがよい（と思う）。
-
-ユーザに表示するアプリ名はあとから変更できるのでご安心を。
+後述の Bundle Identifier に用いられるので，アルファベットを用いるのがよい（と思う）。  
+ユーザに対して表示するアプリ名はあとから変更できる。
 
 #### **Team**
 
@@ -45,8 +44,7 @@ Xcode を起動し，**Create a new Xcode project** を選択する。
 #### **Organization Identifier**
 
 業界の慣習として，所有ドメインを逆順にして設定することが多い。  
-例えば `novel-stud.io` というドメインを所有している場合，Organization Identifier は `io.novel-stud` とする。
-
+例えば `novel-stud.io` というドメインを所有している場合，Organization Identifier は `io.novel-stud` とする。  
 ドメインを所有していない場合，他と被らなさそうなキラキラネームを採用すること。
 
 #### **Bundle Identifier**
@@ -65,7 +63,7 @@ Xcode を起動し，**Create a new Xcode project** を選択する。
 
 ＊本 Wiki では基本的に Storyboard での設計を扱います。
 
-#### **Life Name**
+#### **Life Cycle**
 
 Storyboard の場合は UIKit App Delegate になる。
 
@@ -80,11 +78,15 @@ Storyboard の場合は UIKit App Delegate になる。
 
 #### **Use Core Data**
 
-アプリ内にデータベースを構築したい場合などはチェックを入れる。
-
-＊本 Wiki では Core Data については扱いません。
+アプリ内にデータベースを構築したい場合などはチェックを入れる。  
+＊本 Wiki では Core Data については扱いません。おそらく。
 
 #### **Include Tests**
 
-プロジェクトに UI Test と Unit Test を含めるかどうか。  
-テストを書かずに開発するなんてのは三流デベロッパのやることなので，今はよくわからなくてもとりあえずチェックは入れておきましょう。
+プロジェクトに UI Test と Unit Test を含める場合はチェックを入れる。  
+テストを書かずに開発するなんてのは三流デベロッパのやることなので，今はよくわからなくてもチェックは入れておきましょう。
+
+すべての基本設定を終えたら，次の画面では保存するディレクトリを選択する。
+
+プロジェクトを Git 管理する場合，**Create Git repository on my Mac** にチェックを入れると `git init` が自動的に実行される。  
+もちろんあとから手動で `git init` してもOK。
