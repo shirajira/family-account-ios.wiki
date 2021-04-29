@@ -10,19 +10,19 @@ Each page in this wiki is written in ONLY Japanese.
 
 ## **環境構築**
 
-### **Xcode**
+### **Xcode 関係**
 
 - [[Xcode プロジェクト新規作成|Xcode プロジェクト新規作成]]
 
-## **Xcode**
+## **Xcode Tips**
 
 - [[Xcode バージョン確認|Xcode バージョン確認]]
 
-## **Swift**
+## **Swift Tips**
 
 - [[Swift バージョン確認|Swift バージョン確認]]
 
-### **CocoaPods**
+### **CocoaPods Tips**
 
 - [[CocoaPods インストール方法|CocoaPods インストール方法]]
 - [[CocoaPods バージョン確認とアップデート|CocoaPods バージョン確認とアップデート]]
@@ -31,7 +31,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[CocoaPods 各ライブラリのバージョン更新|CocoaPods 各ライブラリのバージョン更新]]
 - [[CocoaPods 各ライブラリの警告を消す|CocoaPods 各ライブラリの警告を消す]]
 
-## **GitHub**
+## **GitHub Tips**
 
 ### **Wiki**
 
