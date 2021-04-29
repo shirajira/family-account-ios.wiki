@@ -25,7 +25,7 @@ $ pod outdated
 
 ### **実行結果の例**
 
-```zsh
+```
 Updating spec repo `trunk`
 Analyzing dependencies
 The color indicates what happens when you run `pod update`
