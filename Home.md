@@ -50,3 +50,7 @@ Each page in this wiki is written in ONLY Japanese.
 ### **Wiki**
 
 - [[GitHub Wiki 内の他ページへのリンク]]
+
+## **ライフハック**
+
+- [[MacBook ストレージ容量を確保する]]
