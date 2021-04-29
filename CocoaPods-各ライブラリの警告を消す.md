@@ -46,4 +46,4 @@ $ pod install
 
 ---
 参考:  
-[Xcode上でCocoaPodsのライブラリの警告を非表示にする方法](https://qiita.com/fr0g_fr0g/items/43fabbcc21c87dfc31c6)
+[Xcode上でCocoaPodsのライブラリの警告を非表示にする方法 - Qiita](https://qiita.com/fr0g_fr0g/items/43fabbcc21c87dfc31c6)
