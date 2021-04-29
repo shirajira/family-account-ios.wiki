@@ -7,7 +7,7 @@ iOS では，端末またはアプリの言語設定によってアプリ内の�
 
 ## **実装方法**
 
-**PROJECT -> Info -> Localizations** まで進むと，デフォルトでは以下のような設定になっていると思われる。
+**プロジェクト設定 -> PROJECT -> Info -> Localizations** まで進むと，デフォルトでは以下のような設定になっていると思われる。
 
 | Localization | Resources |
 | - | - |
