@@ -13,6 +13,45 @@
 こちらを参考に設定してください。  
 -> [[Git 特定のファイルをコミット対象から除外]]
 
+## **プロジェクトの設定**
+
+Xcode 左カラムにある **Project navigator -> Project name -> PROJECT** を開く。
+
+### **Deployment Target**
+
+**PROJECT -> Info -> Deployment Target** に，サポートする iOS の最低バージョンを設定する。  
+サポートする OS の範囲が広くなればなるほど開発コストも大きくなるので注意すること。  
+最新のメジャーバージョンのひとつ前くらいまでが現実的か。
+
+### **Localizations**
+
+**PROJECT -> Info -> Localizations** に，サポートする言語を設定する。  
+初期設定は英語のみ。  
+詳細については別記事にまとめる予定。
+
+## **ターゲットの設定**
+
+Xcode 左カラムにある **Project navigator -> Project name -> TARGETS -> Project name（〜Tests ではないもの）** を開く。
+
+### **Identity**
+
+**TARGETS -> General -> Identity** に以下を設定する。
+
+- Display Name ... ユーザに表示するアプリ名
+- Bundle Identifier ... バンドルID
+- Version ... アプリのバージョン番号
+- Build ... 同一 Version のビルド番号
+
+関連  
+[[Xcode バージョン情報の設定方法]]
+
+### **Deployment Info**
+
+先ほど Deployment Target で指定した iOS のバージョンが表示されているはず。  
+サポートするデバイス（iPhone, iPad, Mac）にチェックを入れる。
+
+Device Orientation にはサポートするデバイスの向きを設定する。
+
 ## **ステージング環境を追加する**
 
 Xcode で新規作成したプロジェクトには Build Configuration として Debug と Release が用意されている。  
