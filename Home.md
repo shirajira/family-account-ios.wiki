@@ -12,8 +12,8 @@ Each page in this wiki is written in ONLY Japanese.
 
 以下の情報については本 Wiki では原則として取り扱いません。
 
-- ターミナルの操作方法，コマンドなど
-- Git の概要，基本コマンドなど
+- ターミナルの基本操作，コマンドなど
+- Git の基本操作など
 - XML の概要
 
 ## **環境構築**
