@@ -36,7 +36,7 @@ Each page in this wiki is written in ONLY Japanese.
 
 - [[Swift バージョン確認]]
 
-### **CocoaPods Tips**
+## **CocoaPods Tips**
 
 - [[CocoaPods インストール方法]]
 - [[CocoaPods バージョン確認とアップデート]]
