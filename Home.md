@@ -13,6 +13,7 @@ Each page in this wiki is written in ONLY Japanese.
 ### **Xcode 関係**
 
 - [[Xcode プロジェクト新規作成|Xcode プロジェクト新規作成]]
+- [[Xcode プロジェクト基本設定|Xcode プロジェクト基本設定]]
 
 ## **Xcode Tips**
 
