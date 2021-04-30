@@ -7,7 +7,7 @@
 ### **ProjectNameTests**
 
 いわゆる単体テスト。  
-実装したロジックが正しいかどうかをテストすることができる。
+実装したロジックが期待通りに動作するかどうかを確認できる。
 
 一般に，コーディング後にテストを行うウォーターフォール型の開発手法には（使い方次第だが）あまりマッチしない。  
 外部環境の変化が激しいアプリ開発においては，テスト駆動開発（TDD）を意識すると変化に柔軟な開発ライフが送れることでしょう。
@@ -34,7 +34,7 @@ ProjectNameTests
     Info.plist
 ```
 
-`ProjectNameTests` ディレクトリ以下に各モジュールのテストを追加していくことになる。（追加方法は後述）  
+`ProjectNameTests` 以下に各モジュールのテストを追加していくことになる。（追加方法は後述）  
 また，最初からバンドルされている `ProjectNameTests.swift` は特に使用しなくてもよいが，プロジェクトから削除するとダメっぽい。  
 `Info.plist` はとりあえずノータッチでOK。
 
@@ -55,9 +55,9 @@ ProjectNameTests
 
 ### **2. テストの追加方法**
 
-ProjectNameTests を右クリックして，**New File... -> Unit Test Case Class** を選択し，クラス名を入力。  
-クラス名はテスト対象モジュールに `Tests` サフィックスをつけたものにするとよいでしょう。（開発チームでルール化してください）  
-サブクラスは XCTestCase，言語は Swift を指定する。
+**ProjectNameTests** を右クリックして，**New File... -> Unit Test Case Class** を選択し，クラス名を入力。  
+クラス名はテスト対象モジュールに `Tests` サフィックスをつけたものにするとよいでしょう。  
+サブクラスは **XCTestCase**，言語は **Swift** を指定する。
 
 以下のような記述のファイルが追加される。
 
@@ -89,15 +89,76 @@ class SampleTests: XCTestCase {
 }
 ```
 
-まず，`@testable import ProjectName` を追加する。
+まず，`@testable import ProjectName` を追加する。  
+この記述により **ProjectName** 内のクラスや関数のテストが実行できるようになる。
 
 ```swift
 import XCTest
 @testable import ProjectName  // 追加
 
 class SampleTests: XCTestCase {
+
     // 中略
+
 }
 ```
 
-setUpWithError()
+テストメソッドを追加するには，`test` をプリフィックスとしたメソッドを追加していけばよい。  
+テストメソッドの書き方については後述する。
+
+```swift
+import XCTest
+@testable import ProjectName  // 追加
+
+class SampleTests: XCTestCase {
+
+    // 正常系のテスト
+    func testSampleValidCase() {
+        // ...
+    }
+
+    // 異常系のテスト
+    func testSampleInvalidCase() {
+        // ...
+    }
+
+}
+```
+
+各テストの前処理および後処理が必要であれば，`setUp()` や `tearDown()` あたりをオーバーライドすればよい。  
+これらは各テストメソッド実行前と実行後にコールされる。
+
+```swift
+import XCTest
+@testable import ProjectName  // 追加
+
+class SampleTests: XCTestCase {
+
+    // 前処理
+    override func setUp() {
+        // ...
+    }
+    override func setUpWithError() throws {
+        // ...
+    }
+
+    // 後処理
+    override func tearDown() {
+        // ...
+    }
+    override func tearDownWithError() throws {
+        // ...
+    }
+
+    // 正常系のテスト
+    func testSampleValidCase() {
+        // ...
+    }
+
+    // 異常系のテスト
+    func testSampleInvalidCase() {
+        // ...
+    }
+
+}
+```
