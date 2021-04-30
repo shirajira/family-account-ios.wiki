@@ -10,7 +10,7 @@
 実装したロジックが正しいかどうかをテストすることができる。
 
 一般に，コーディング後にテストを行うウォーターフォール型の開発手法には（使い方次第だが）マッチしない。  
-テスト駆動開発（TDD）を意識するとよりよい結果が得られるでしょう。
+外部環境の変化が激しいアプリ開発においては，テスト駆動開発（TDD）を意識すると変化に柔軟な開発ライフが送れることでしょう。
 
 ### **ProjectNameUITests**
 
@@ -21,6 +21,70 @@
 
 ### **1. 環境設定**
 
+プロジェクト新規作成時に **Include Tests** にチェックを入れていれば基本的な設定は済んでいると思われるが，一応以下を確認してください。
 
+関連  
+[[Xcode プロジェクト新規作成]]
 
+プロジェクトツリーが以下のようになっていることを確認する。
 
+```
+ProjectNameTests
+    ProjectNameTests.swift
+    Info.plist
+```
+
+`ProjectNameTests` ディレクトリ以下に各モジュールのテストを追加していくことになる。（追加方法は後述）  
+また，最初からバンドルされている `ProjectNameTests.swift` は特に使用しなくてもよいが，プロジェクトから削除するとダメっぽい。  
+`Info.plist` はとりあえずノータッチでOK。
+
+次に，**プロジェクト設定 -> TARGETS -> ProjectNameTests -> General -> Testing** まで進み，**Host Application** が **ProjectName** になっていることを確認する。  
+**Allow testing Host Application APIs** にはチェックを入れる。
+
+#### **コードカバレッジを取得（推奨）**
+
+コードカバレッジを取得するには，**Edit Scheme... -> Test -> Options -> Code Coverage** にチェックを入れ，右プルダウンで取得対象のターゲットを指定する。  
+ターゲットは **all targets** または **some targets** から選択。  
+**some targets** の場合はその下にある **+** から対象ターゲットを指定してください。
+
+エディタ上にコードカバレッジを表示するには，エディタ右上の設定アイコンをクリックし，**Code Coverage** にチェックを入れる。  
+エディタの右側に，その行がテストで実行された回数が表示されるようになる。  
+命令網羅（C0）のカバレッジを，例えば 80% 以上にするなどの品質目標を設定しておくとよいでしょう。
+
+テストのサマリは Xcode 左メニューの **Report navigator**（右端）で確認できる。
+
+### **2. テストの追加方法**
+
+ProjectNameTests を右クリックして，**New File... -> Unit Test Case Class** を選択し，クラス名を入力。  
+クラス名はテスト対象モジュールに `Tests` サフィックスをつけたものにするとよいでしょう。（開発チームでルール化してください）  
+サブクラスは XCTestCase，言語は Swift を指定する。
+
+以下のような記述のファイルが追加される。
+
+```swift
+import XCTest
+
+class SampleTests: XCTestCase {
+
+    override func setUpWithError() throws {
+        // Put setup code here. This method is called before the invocation of each test method in the class.
+    }
+
+    override func tearDownWithError() throws {
+        // Put teardown code here. This method is called after the invocation of each test method in the class.
+    }
+
+    func testExample() throws {
+        // This is an example of a functional test case.
+        // Use XCTAssert and related functions to verify your tests produce the correct results.
+    }
+
+    func testPerformanceExample() throws {
+        // This is an example of a performance test case.
+        self.measure {
+            // Put the code you want to measure the time of here.
+        }
+    }
+
+}
+```
