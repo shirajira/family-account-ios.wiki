@@ -10,7 +10,7 @@
 を調べたい。
 
 CocoaPods 本体のバージョンを確認したい場合は以下を参照してください。  
--> [[CocoaPods バージョン確認とアップデート|CocoaPods バージョン確認とアップデート]]
+-> [[CocoaPods バージョン確認とアップデート]]
 
 ## **実行方法**
 
@@ -51,8 +51,8 @@ The following pod updates are available:
 - 赤色 ... `pod update` を実行してもアップデートされない（`Podfile` のバージョン指定が優先）
 
 関連:  
-[[CocoaPods 各ライブラリのバージョン指定|CocoaPods 各ライブラリのバージョン指定]]  
-[[CocoaPods 各ライブラリのバージョン更新|CocoaPods 各ライブラリのバージョン更新]]
+[[CocoaPods 各ライブラリのバージョン指定]]  
+[[CocoaPods 各ライブラリのバージョン更新]]
 
 ---
 参考:  
