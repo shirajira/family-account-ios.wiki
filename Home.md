@@ -49,6 +49,10 @@ Each page in this wiki is written in ONLY Japanese.
 
 ## **GitHub Tips**
 
+### **Repository**
+
+- [[GitHub リポジトリのインポート]]
+
 ### **Wiki**
 
 - [[GitHub Wiki 内の他ページへのリンク]]
