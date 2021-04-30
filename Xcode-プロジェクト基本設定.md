@@ -1,6 +1,6 @@
 # **Xcode プロジェクト基本設定**
 
-前編  
+前編:  
 [[Xcode プロジェクト新規作成]]
 
 ## **はじめに**
@@ -15,7 +15,7 @@
 
 ## **プロジェクトの設定**
 
-Xcode 左カラムにある **Project navigator -> Project name -> PROJECT** を開く。
+Xcode 左メニューにある **Project navigator -> Project name -> PROJECT** を開く。
 
 ### **Deployment Target**
 
@@ -28,12 +28,12 @@ Xcode 左カラムにある **Project navigator -> Project name -> PROJECT** を
 **PROJECT -> Info -> Localizations** に，サポートする言語を設定する。  
 初期設定は英語のみ。  
 
-関連  
+関連:  
 [[Xcode アプリのローカライズ]]
 
 ## **ターゲットの設定**
 
-Xcode 左カラムにある **Project navigator -> Project name -> TARGETS -> Project name（〜Tests ではないもの）** を開く。
+Xcode 左メニューにある **Project navigator -> Project name -> TARGETS -> Project name（〜Tests ではないもの）** を開く。
 
 ### **Identity**
 
@@ -44,7 +44,7 @@ Xcode 左カラムにある **Project navigator -> Project name -> TARGETS -> Pr
 - Version ... アプリのバージョン番号
 - Build ... 同一 Version のビルド番号
 
-関連  
+関連:  
 [[Xcode バージョン情報の設定方法]]
 
 ### **Deployment Info**
@@ -65,9 +65,9 @@ Device Orientation にはサポートするデバイスの向きを設定する�
 これを活用すると，ひとつのアプリに対して複数のインスタンスを生成できるようになる。
 
 SceneDelegate の実装は任意であるため，複数起動を想定しないのであればいっそ削除してしまったほうがヘルシーな構成になる。  
-筆者は問答無用で削除している。
+**筆者は問答無用で削除している。**
 
-関連  
+関連:  
 [[Xcode SceneDelegate を削除する]]
 
 ちなみに AppDelegate は必須。削除してはいけない。
@@ -147,6 +147,8 @@ iOS 上では Bundle ID を変えることによって異なるアプリケー�
 米国の輸出コンプライアンスにより，独自の暗号化技術を用いている場合は適切なドキュメントを提出する必要がある。  
 App Store 審査提出時に使用していないことをいちいち回答しないといけないため，それをスキップするための設定となる。  
 なお，HTTPS など広く普及している暗号化技術はこのコンプライアンスの対象外となっている。
+
+当然，独自の暗号化技術を採用している場合はこの設定はせずに，適切なドキュメントを Apple に提出しましょう。
 
 ### **実装方法**
 
