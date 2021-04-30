@@ -43,7 +43,7 @@ ProjectNameTests
 
 #### **コードカバレッジを取得（推奨）**
 
-コードカバレッジを取得するには，**Edit Scheme... -> Test -> Options -> Code Coverage** にチェックを入れ，右プルダウンで取得対象のターゲットを指定する。  
+コードカバレッジを取得するには，**Edit Scheme... -> Test -> Options** の **Code Coverage** にチェックを入れ，右プルダウンで取得対象のターゲットを指定する。  
 ターゲットは **all targets** または **some targets** から選択。  
 **some targets** の場合はその下にある **+** から対象ターゲットを指定してください。
 
@@ -88,3 +88,16 @@ class SampleTests: XCTestCase {
 
 }
 ```
+
+まず，`@testable import ProjectName` を追加する。
+
+```swift
+import XCTest
+@testable import ProjectName  // 追加
+
+class SampleTests: XCTestCase {
+    // 中略
+}
+```
+
+setUpWithError()
