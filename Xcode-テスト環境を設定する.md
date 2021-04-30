@@ -103,12 +103,12 @@ class SampleTests: XCTestCase {
 }
 ```
 
-テストメソッドを追加するには，`test` をプリフィックスとしたメソッドを追加していけばよい。  
+テストメソッドを追加するには，`test` をプリフィックスとしたメソッドを必要なだけ追加していけばよい。  
 テストメソッドの書き方については後述する。
 
 ```swift
 import XCTest
-@testable import ProjectName  // 追加
+@testable import ProjectName
 
 class SampleTests: XCTestCase {
 
@@ -130,7 +130,7 @@ class SampleTests: XCTestCase {
 
 ```swift
 import XCTest
-@testable import ProjectName  // 追加
+@testable import ProjectName
 
 class SampleTests: XCTestCase {
 
@@ -162,3 +162,28 @@ class SampleTests: XCTestCase {
 
 }
 ```
+
+### **3. テストの実装方法**
+
+そのテストが期待通りかどうかは，得られた結果を比較することにより判断できる。
+
+例えば，ある整数を二倍にする関数，
+
+```swift
+func double(x: Int) -> Int {
+    return x * 2
+}
+```
+
+をテストするとき，以下のようなアサーションを入れて結果の比較を行えばよい。
+
+```swift
+func testDouble {
+    let y = double(x: 100)  // 実行
+    XCTAssertEqual(y, 200)  // 結果の比較
+}
+```
+
+ただし，ランダムな入力に対する結果の比較を行ってもそれほど効率は上がらないので，一般にはコーナーケースや条件分岐が発生しそうな入力を重点的にテストする。
+
+このテストフレームワークを活用するためには必然的にテスタビリティの高い設計が求められるため，最初からテストすることを想定した実装仕様にしておくことが運用上望ましい。
