@@ -34,6 +34,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode SceneDelegate を削除する]]
 - [[Xcode アプリのローカライズ]]
 - [[Xcode ブラウザを起動する]]
+- [[Xcode カラーアセットを追加]]
 
 ## **Swift Tips**
 
