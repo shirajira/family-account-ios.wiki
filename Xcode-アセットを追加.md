@@ -30,7 +30,7 @@ import UIKit
 
 extension UIColor {
 
-    static let mainAccent = UIColor(named: "mainAccent")!
+    static let mainAccent = UIColor(named: "MainAccent")!
 
 }
 ```
