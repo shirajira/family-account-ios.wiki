@@ -89,3 +89,48 @@ let area = screen.width * screen.height
 ```
 
 可読性に留意して活用すること。
+
+## **戻り値を省略する**
+
+以下のような関数 `method` が定義されているとき，
+
+```swift
+func method() -> Bool {
+    return doSomething()
+}
+```
+
+これを他の場所からコールする場合，戻り値を受け取らない以下のような書き方をすると，
+
+```swift
+func execute() {
+    method()
+}
+```
+
+>Result of call to 'method()' is unused
+
+という警告が出てしまう。  
+この警告を回避するには以下のように記述する必要があるが，
+
+```swift
+func execute() {
+    _ = method()
+}
+```
+
+その関数の性質（戻り値に興味がない，など）によっては省略したくなる場合がある。  
+その場合，関数宣言の先頭に `@discardableResult` を付与すればよい。
+
+```swift
+@discardableResult
+func method() -> Bool {
+    return doSomething()
+}
+```
+
+これで警告が出なくなる。
+
+---
+参考:  
+[[Swift] 関数の返り値を使わない時は – su- tech blog](https://tech-blog.sgr-ksmt.org/2016/09/24/discardable_result/)
