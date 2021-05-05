@@ -35,6 +35,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode バージョン情報の設定方法]]
 - [[Xcode SceneDelegate を削除する]]
 - [[Xcode アプリのローカライズ]]
+- [[Xcode テスト環境を設定する]]
 - [[Xcode ブラウザを起動する]]
 - [[Xcode アセットを追加]]
 
