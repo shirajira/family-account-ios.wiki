@@ -41,6 +41,7 @@ Each page in this wiki is written in ONLY Japanese.
 ## **Swift Tips**
 
 - [[Swift バージョン確認]]
+- [[Swift 関数宣言]]
 
 ## **CocoaPods Tips**
 
