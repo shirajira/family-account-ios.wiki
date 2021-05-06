@@ -12,6 +12,7 @@ Each page in this wiki is written in ONLY Japanese.
 - ターミナルの操作，コマンドなど
 - Git
 - XML
+- Vim
 
 ### **注意事項**
 
