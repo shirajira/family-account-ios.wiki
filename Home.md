@@ -39,11 +39,13 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode テスト環境を設定する]]
 - [[Xcode ブラウザを起動する]]
 - [[Xcode アセットを追加]]
+- [[Xcode スプラッシュ画面を作成する]]
 
 ## **Swift Tips**
 
 - [[Swift バージョン確認]]
 - [[Swift 関数宣言]]
+- [[Swift スリープ]]
 
 ## **CocoaPods Tips**
 
