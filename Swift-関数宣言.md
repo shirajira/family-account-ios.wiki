@@ -164,7 +164,7 @@ print(text)
 HogeHoge
 ```
 
-入力の Hoge が繰り返されて HogeHoge となっている。
+入力の `"Hoge"` が繰り返されて `"HogeHoge"` となっている。
 
 ---
 参考:  
