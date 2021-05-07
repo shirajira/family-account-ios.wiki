@@ -131,6 +131,40 @@ func method() -> Bool {
 
 これで警告が出なくなる。
 
+```swift
+@discardableResult func method() -> Bool {
+    return doSomething()
+}
+```
+
+同じ行に書いてもOK。
+
+## **参照渡し**
+
+`inout` をつけると，呼び出し先での実行結果が呼び出し元にも及ぶようになる。  
+以下は，受け取った `text` を繰り返して `text` に戻す関数の実装例。
+
+```swift
+func repeatString(text: inout String) {
+    text = text + text
+}
+```
+
+コールするときは引数の前に `&` をつける。
+
+```swift
+var text: String = "Hoge"
+repeatString(text: &text)
+print(text)
+```
+
+実行結果。  
+入力の Hoge が繰り返されて HogeHoge となっている。
+
+```
+HogeHoge
+```
+
 ---
 参考:  
 [[Swift] 関数の返り値を使わない時は – su- tech blog](https://tech-blog.sgr-ksmt.org/2016/09/24/discardable_result/)
