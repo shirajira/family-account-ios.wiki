@@ -1,6 +1,11 @@
 # **Swift タイムスタンプを取得**
 
-## **実装方法**
+`DateFormatter` を使おう。
+
+公式リファレンス:  
+[DateFormatter | Apple Developer Documentation](https://developer.apple.com/documentation/foundation/dateformatter)
+
+## **実装例**
 
 以下は，実行時の時刻を指定のフォーマットに変換した文字列を取得する関数の実装例である。
 
