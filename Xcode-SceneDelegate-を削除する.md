@@ -76,6 +76,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 ファイルを削除する。
 
+ビルドして，問題なく立ち上がることを確認してください。
+
 ---
 参考:  
 [iOS13でSceneDelegateを使わないでアプリを作る - Qiita](https://qiita.com/u5_03/items/ff005e7cab7ff509f140)
