@@ -41,6 +41,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 上記例では 1sec のスリープを入れてアプリの Main Interface が起動するのを遅延させている。  
 1sec 未満のスリープを実装したければ `usleep()` などの採用を検討してください。
 
+（個人的には 500ms 程度がいいと思う）
+
 関連:  
 [[Swift スリープ]]
 
