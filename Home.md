@@ -51,6 +51,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Swift 関数宣言]]
 - [[Swift スリープ]]
 - [[Swift タイムスタンプを取得]]
+- [[Swift nil の外し方]]
 
 ## **CocoaPods Tips**
 
