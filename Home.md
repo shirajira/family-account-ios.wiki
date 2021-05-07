@@ -46,6 +46,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Swift バージョン確認]]
 - [[Swift 関数宣言]]
 - [[Swift スリープ]]
+- [[Swift タイムスタンプを取得]]
 
 ## **CocoaPods Tips**
 
