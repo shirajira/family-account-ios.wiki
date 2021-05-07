@@ -15,7 +15,7 @@ Each page in this wiki is written in ONLY Japanese.
 - Vim
 - XML や JSON などのデータ構造
 
-あるとよいですがなくてもいいです。
+あるとよいですがなくても大丈夫です。
 
 ### **注意事項など**
 
