@@ -39,7 +39,7 @@ if let user = user {
 
 ### **guard let**
 
-対象の変数が `nil` だったら処理を中断したい場合によく使う。
+対象の変数が `nil` だったら処理を中断したいという場合によく使う。
 
 ```swift
 let user: User? = ...
