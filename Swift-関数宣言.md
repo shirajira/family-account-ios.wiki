@@ -158,12 +158,13 @@ repeatString(text: &text)
 print(text)
 ```
 
-実行結果。  
-入力の Hoge が繰り返されて HogeHoge となっている。
+実行結果。
 
 ```
 HogeHoge
 ```
+
+入力の Hoge が繰り返されて HogeHoge となっている。
 
 ---
 参考:  
