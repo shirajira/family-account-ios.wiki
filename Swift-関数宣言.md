@@ -166,6 +166,8 @@ HogeHoge
 
 入力の `"Hoge"` が繰り返されて `"HogeHoge"` となっている。
 
+考え方は C のポインタ渡し，C++ の参照渡しに近いかも。
+
 ---
 参考:  
 [[Swift] 関数の返り値を使わない時は – su- tech blog](https://tech-blog.sgr-ksmt.org/2016/09/24/discardable_result/)
