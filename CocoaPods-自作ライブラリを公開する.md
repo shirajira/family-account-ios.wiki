@@ -19,10 +19,10 @@ Xcode を起動し，**メニューバー -> File -> New -> Swift Package...** �
 - Tags: 任意
 - Where: 保存先ディレクトリ
 
-Source Control では **Create Git Repository on my Mac** にチェックを入れるか，手動で `git init` するかはお好みで。  
+Source Control では **Create Git Repository on my Mac** にチェックを入れるか，または手動で `git init` するかはお好みで。  
 筆者はすでに `git init` 済みのディレクトリに保存したので Source Control はグレーアウトしてました。
 
-### **2. パッケージの初期設定**
+### **2. ライブラリを実装**
 
 #### **Package.swift**
 
@@ -30,28 +30,42 @@ Source Control では **Create Git Repository on my Mac** にチェックを入�
 
 #### **Sources/**
 
-ライブラリのコードを格納するディレクトリ。
+ライブラリのコードを格納するディレクトリ。  
+外部からアクセス可能なクラスや関数には `open` や `public` 修飾子を忘れずに。
 
 #### **Tests/**
 
 ライブラリのテストコードを格納するディレクトリ。
 
-### **3. コードを書く**
+テストの書き方などについては以下を参照してください。  
+[[Xcode テスト環境を設定する]]
 
-書きましょう。
+### **3. Podspec ファイルを作成**
 
-外部からアクセス可能なクラスや関数には `open` や `public` 修飾子を忘れずに。
+プロジェクトのルートに移動し，以下コマンドを実行する。  
+`YourLibraryName` は自作ライブラリの名前に置き換えてください。
 
-### **4. コードを書く**
+```zsh
+$ cd your_project/
+$ pod spec create YourLibraryName
+```
 
-書きましょう。
+こんなメッセージが出れば成功。
 
-基本は Xcode プロジェクトと同じ。  
--> [[Xcode テスト環境を設定する]]
+```zsh
+Specification created at YourLibraryName.podspec
+```
+
+### **4. Podspec ファイルをカスタマイズ**
 
 
+
+
+
+
+### ****
 
 ---
 参考:  
-[CocoaPodsでiOSのライブラリーを作ってみる](https://qiita.com/trantan/items/f3c107a2eeae0f1dcd64)  
+[CocoaPodsでiOSのライブラリーを作ってみる - Qiita](https://qiita.com/trantan/items/f3c107a2eeae0f1dcd64)  
 [Swiftで自作ライブラリを公開する手順 - Qiita](https://qiita.com/jjjkkkjjj/items/727517263292ae7a3a87)
