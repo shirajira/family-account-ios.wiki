@@ -61,7 +61,7 @@ Specification created at YourLibraryName.podspec
 プロジェクトのルートに `podspec` ファイルが生成されているはずである。  
 このファイルを開き，ファイル内のコメントに従ってライブラリの情報を記載していく。
 
-文法に関する公式ドキュメント  
+文法に関する公式ドキュメント:  
 [CocoaPods Guides - Podspec Syntax Reference](https://guides.cocoapods.org/syntax/podspec.html)
 
 記載した内容が正しいかどうかは，以下コマンドで確認できる。  
@@ -81,6 +81,8 @@ $ pod trunk register email@example.com yourname
 ```
 
 メールアドレスとユーザ名はご自身のものに置き換えてください。
+
+### **6. 公開する**
 
 ---
 参考:  
