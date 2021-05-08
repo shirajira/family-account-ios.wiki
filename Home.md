@@ -61,6 +61,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[CocoaPods 各ライブラリのバージョン確認]]
 - [[CocoaPods 各ライブラリのバージョン更新]]
 - [[CocoaPods 各ライブラリの警告を消す]]
+- [[CocoaPods 自作ライブラリを公開する]]
 
 ## **GitHub Tips**
 
