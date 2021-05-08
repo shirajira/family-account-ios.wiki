@@ -9,8 +9,6 @@ CocoaPods の概要やツールのインストール方法はこちらを参照�
 
 ## **操作手順**
 
-### **0. 事前準備**
-
 ### **1. パッケージを作成**
 
 Xcode を起動し，**メニューバー -> File -> New -> Swift Package...** を選択。  
@@ -95,9 +93,6 @@ $ pod trunk me
 ```zsh
 $ pod trunk push YourLibraryName.podspec
 ```
-
-
-
 
 ## **トラブルシューティング**
 
