@@ -69,7 +69,7 @@ Specification created at YourLibraryName.podspec
 $ pod lib lint
 ```
 
-### **5. ユーザ登録**
+### **5. ユーザ登録（初回のみ）**
 
 以下コマンドで CocoaPods にユーザ登録する。  
 登録したメールアドレス宛に本人確認用の URL が届くので，アクセスして Confirm してください。
@@ -88,15 +88,25 @@ $ pod trunk me
 
 ### **6. 公開する**
 
-以下コマンドで登録。
+`podspec` ファイルに記載した `spec.version` と同じタグを main (master) ブランチに push しておいてください。  
+形式は `1.0.0` などの三桁区切りである必要がある。
+
+その後，以下コマンドで登録。
 
 ```zsh
 $ pod trunk push YourLibraryName.podspec
 ```
 
+以下コマンドで削除することもできる。  
+削除するバージョンは自身のものに置き換えてください。
+
+```zsh
+$ pod trunk delete YourLibraryName 1.0.0
+```
+
 ## **トラブルシューティング**
 
-筆者環境では GitHub の認証情報を `.netrc` に記載していたが，権限エラーが発生。
+筆者環境では GitHub の認証情報を `.netrc` に記載していたが，ユーザ登録の際に権限エラーが発生。
 
 ```
 Netrc::Error - Permission bits for '/Users/username/.netrc' should be 0600, but are 644
