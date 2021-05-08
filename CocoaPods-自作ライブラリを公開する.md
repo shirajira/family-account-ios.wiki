@@ -82,7 +82,39 @@ $ pod trunk register email@example.com yourname
 
 メールアドレスとユーザ名はご自身のものに置き換えてください。
 
+登録情報は以下コマンドで確認できる。
+
+```zsh
+$ pod trunk me
+```
+
 ### **6. 公開する**
+
+以下コマンドで登録。
+
+```zsh
+$ pod trunk push YourLibraryName.podspec
+```
+
+
+
+
+## **トラブルシューティング**
+
+筆者環境では GitHub の認証情報を `.netrc` に記載していたが，権限エラーが発生。
+
+```
+Netrc::Error - Permission bits for '/Users/username/.netrc' should be 0600, but are 644
+```
+
+エラーメッセージによると `.netrc` は 644 じゃなくて 600 にしてねってことなので，以下コマンドで変更した。
+
+```zsh
+$ chmod 600 /Users/username/.netrc
+```
+
+参考:  
+[Error on pod trunk push · Issue #7555 · CocoaPods/CocoaPods](https://github.com/CocoaPods/CocoaPods/issues/7555)
 
 ---
 参考:  
