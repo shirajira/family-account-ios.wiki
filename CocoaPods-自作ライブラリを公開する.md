@@ -58,12 +58,29 @@ Specification created at YourLibraryName.podspec
 
 ### **4. Podspec ファイルをカスタマイズ**
 
+プロジェクトのルートに `podspec` ファイルが生成されているはずである。  
+このファイルを開き，ファイル内のコメントに従ってライブラリの情報を記載していく。
 
+文法に関する公式ドキュメント  
+[CocoaPods Guides - Podspec Syntax Reference](https://guides.cocoapods.org/syntax/podspec.html)
 
+記載した内容が正しいかどうかは，以下コマンドで確認できる。  
+ちょっとだけ時間がかかるようなので少し待つ。
 
+```zsh
+$ pod lib lint
+```
 
+### **5. ユーザ登録**
 
-### ****
+以下コマンドで CocoaPods にユーザ登録する。  
+登録したメールアドレス宛に本人確認用の URL が届くので，アクセスして Confirm してください。
+
+```zsh
+$ pod trunk register email@example.com yourname
+```
+
+メールアドレスとユーザ名はご自身のものに置き換えてください。
 
 ---
 参考:  
