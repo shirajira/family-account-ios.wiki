@@ -44,6 +44,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode ブラウザを起動する]]
 - [[Xcode アセットを追加する]]
 - [[Xcode スプラッシュ画面を作成する]]
+- [[Xcode フォントを追加する]]
 
 ## **Swift Tips**
 
