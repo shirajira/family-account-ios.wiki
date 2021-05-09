@@ -30,7 +30,9 @@
 Xcode を開き，追加したいフォントを Project Navigator 内に D&D する。  
 `Fonts/` などのフォルダを作成して管理するとよいでしょう。
 
-追加時のダイアログでは **Destination: Copy items if needed** にチェックを入れてください。
+追加時のダイアログでは **Destination: Copy items if needed** にチェックを入れる。
+
+追加後，当該フォントの **File Inspector -> Traget Membership** を開き，追加したいターゲットにチェックを入れる。
 
 Interface Builder で直接指定するだけならここまでの設定でOK。  
 コードでフォントを指定する場合，以降の手順が追加で必要。
