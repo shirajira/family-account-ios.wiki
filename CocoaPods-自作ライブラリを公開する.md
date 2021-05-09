@@ -108,7 +108,14 @@ $ pod trunk me
 $ pod trunk push YourLibraryName.podspec
 ```
 
-以下コマンドで削除することもできる。
+登録が完了すると，Cocoapods の URL が発行される。  
+ただし専用のページがつくられるまでには少々時間がかかるようで，それまでの間はリポジトリにリダイレクトされるようである。
+
+```
+https://cocoapods.org/pods/YourLibraryName
+```
+
+登録したライブラリは以下コマンドで削除することもできる。
 
 ```zsh
 $ pod trunk delete YourLibraryName 1.0.0
