@@ -9,9 +9,16 @@ CocoaPods の概要やツールのインストール方法はこちらを参照�
 
 ## **操作手順**
 
+### **0. 準備するもの**
+
+- GitHub などのアカウント
+- Xcode
+- CocoaPods
+- CocoaPods のアカウント登録に使うメールアドレス
+
 ### **1. パッケージを作成**
 
-Xcode を起動し，**メニューバー -> File -> New -> Swift Package...** を選択。  
+Xcode を起動し，**メニューバー -> File -> New -> Swift Package...** を選択する。  
 
 - Save as: 公開するライブラリの名称
 - Tags: 任意
@@ -21,6 +28,9 @@ Source Control では **Create Git Repository on my Mac** にチェックを入�
 筆者はすでに `git init` 済みのディレクトリに保存したので Source Control はグレーアウトしてました。
 
 ### **2. ライブラリを実装**
+
+ライブラリを実装していきましょう。  
+どこに何を書くかは以下を参照。
 
 #### **Package.swift**
 
@@ -40,13 +50,14 @@ Source Control では **Create Git Repository on my Mac** にチェックを入�
 
 ### **3. Podspec ファイルを作成**
 
-プロジェクトのルートに移動し，以下コマンドを実行する。  
-`YourLibraryName` は自作ライブラリの名前に置き換えてください。
+ライブラリの実装が終わったら，プロジェクトのルートに移動して以下コマンドを実行する。  
 
 ```zsh
 $ cd your_project/
 $ pod spec create YourLibraryName
 ```
+
+`YourLibraryName` は自作ライブラリの名前に置き換えてください。
 
 こんなメッセージが出れば成功。
 
@@ -80,7 +91,7 @@ $ pod trunk register email@example.com yourname
 
 メールアドレスとユーザ名はご自身のものに置き換えてください。
 
-登録情報は以下コマンドで確認できる。
+登録後，自分の登録情報は以下コマンドで確認できる。
 
 ```zsh
 $ pod trunk me
@@ -97,16 +108,17 @@ $ pod trunk me
 $ pod trunk push YourLibraryName.podspec
 ```
 
-以下コマンドで削除することもできる。  
-削除するバージョンは自身のものに置き換えてください。
+以下コマンドで削除することもできる。
 
 ```zsh
 $ pod trunk delete YourLibraryName 1.0.0
 ```
 
+削除するバージョンは自身のものに置き換えてください。
+
 ## **トラブルシューティング**
 
-筆者環境では GitHub の認証情報を `.netrc` に記載していたが，ユーザ登録の際に権限エラーが発生。
+筆者環境では GitHub の認証情報を `.netrc` に記載していたが，ユーザ登録の際にエラーが発生。
 
 ```
 Netrc::Error - Permission bits for '/Users/username/.netrc' should be 0600, but are 644
