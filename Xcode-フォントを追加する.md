@@ -14,29 +14,30 @@
 
 また，フォントのライセンスについては各自でしっかり確認してください。
 
-### **サポートされている形式**
-
-- otf
-- ttf
-
 ## **追加方法**
 
 ### **0. フォントを入手する**
 
 略。
 
+サポートされている形式は以下の通り。
+
+- otf
+- ttf
+
 ### **1. フォントをプロジェクトに登録する**
 
-Xcode を開き，追加したいフォントを Project Navigator に D&D する。
+Xcode を開き，追加したいフォントを Project Navigator 内に D&D する。  
+`Fonts/` などのフォルダを作成して管理するとよいでしょう。
 
-ダイアログ内 **Destination: Copy items if needed** にはチェックを入れてください。
+追加時のダイアログでは **Destination: Copy items if needed** にチェックを入れてください。
 
 Interface Builder で直接指定するだけならここまでの設定でOK。  
 コードでフォントを指定する場合，以降の手順が追加で必要。
 
-### **2. Info.plist**
+### **2. Info.plist を編集する**
 
-`Info.plist` を開き，以下のような記述を追加する。
+`Info.plist` を開き，追加するフォントを以下のような書式で記載する。
 
 ```xml
 <key>UIAppFonts</key>
