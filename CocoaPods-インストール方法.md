@@ -2,19 +2,22 @@
 
 ## **CocoaPods とは**
 
-公式  
+公式:  
 [https://cocoapods.org/](https://cocoapods.org/)
 
 Objective-C や Swift におけるライブラリ管理サービスおよびツールのこと。  
 アプリ開発に必要なライブラリをかんたんに導入することができる。
 
-また，自分で開発したライブラリを公開することもできる。（本稿では説明しない）
+また，自分で開発したライブラリを公開することもできる。  
+
+関連:  
+[[CocoaPods 自作ライブラリを公開する]]
 
 ## **操作手順**
 
 ### **1. 導入**
 
-公式ドキュメント  
+公式ドキュメント:  
 [CocoaPods Guides - Getting Started](https://guides.cocoapods.org/using/getting-started.html)
 
 ターミナルを起動し，以下コマンドを実行する。
@@ -27,7 +30,7 @@ $ sudo gem install cocoapods
 
 ### **2. 初期化**
 
-公式ドキュメント  
+公式ドキュメント:  
 [CocoaPods Guides - Using CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
 
 プロジェクトのルートに移動し，以下コマンドを順次実行していく。
@@ -48,7 +51,7 @@ $ vim Podfile
 ```
 
 その後，導入したいライブラリを書き足していけばよい。  
-以下は **Alamofire** を導入した例。
+以下は **NovelStudioLint** を導入した例。
 
 ```ruby
 target 'project_name' do
@@ -56,7 +59,7 @@ target 'project_name' do
   use_frameworks!
 
   # Pods for project_name
-  pod 'Alamofire'
+  pod 'NovelStudioLint'
 
   ...
 ```
@@ -68,6 +71,9 @@ $ pod install
 ```
 
 以降，新しい Pod を追加するたびに `pod install` すればOK。
+
+関連:  
+[NovelStudioLint - GitHub](https://github.com/shirajira/NovelStudioLint)
 
 ### **3. プロジェクトの立ち上げ方**
 
@@ -84,5 +90,4 @@ $ pod install
 参考:  
 [CocoaPods.org](https://cocoapods.org/)  
 [CocoaPods Guides - Getting Started](https://guides.cocoapods.org/using/getting-started.html)  
-[CocoaPods Guides - Using CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)  
-[Alamofire on CocoaPods.org](https://cocoapods.org/pods/Alamofire) ... HTTP 通信がかんたんに記述できるライブラリ
+[CocoaPods Guides - Using CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
