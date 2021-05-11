@@ -108,8 +108,9 @@ $ pod trunk me
 $ pod trunk push YourLibraryName.podspec
 ```
 
-登録が完了すると，Cocoapods の URL が発行される。  
-ただし専用のページがつくられるまでには少々時間がかかるようで，それまでの間はリポジトリにリダイレクトされるようである。
+登録が完了すると，CocoaPods の URL が発行される。  
+
+CocoaPods Web ページから検索できるようになるには数日ほどかかるっぽい。
 
 ```
 https://cocoapods.org/pods/YourLibraryName
