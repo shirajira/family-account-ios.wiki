@@ -77,3 +77,4 @@ Each page in this wiki is written in ONLY Japanese.
 ## **ライフハック**
 
 - [[MacBook ストレージ容量を確保する]]
+- [[MacBook 隠しフォルダを常に表示する]]
