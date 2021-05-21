@@ -64,6 +64,11 @@ Each page in this wiki is written in ONLY Japanese.
 - [[CocoaPods 各ライブラリの警告を消す]]
 - [[CocoaPods 自作ライブラリを公開する]]
 
+## **App Store Connect**
+
+- [[App Store Connect アプリをリリースする]]
+- [[App Store Connect アプリをアップデートする]]
+
 ## **GitHub Tips**
 
 ### **Repository**
