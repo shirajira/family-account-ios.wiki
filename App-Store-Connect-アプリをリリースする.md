@@ -40,8 +40,9 @@ App Store Connect のリソースにアクセスするには **Apple Developer P
 ### **0. 準備するもの**
 
 - Apple Developer Program に登録済みの Apple ID
+- 配信したいアプリのプロジェクト一式
 - Xcode
-- 配信したいアプリ
+- キーチェーンアクセス
 
 また，App Store に掲載するアセットとして以下が必要になる。  
 事前に準備しておくとスムースでしょう。
