@@ -106,4 +106,15 @@ Expiration Date に記載の通り，有効期限は一年間である。
 
 ### **2. App ID を作成する**
 
+**Certificates, Identifiers & Profiles -> Identifiers -> Register a new identifier** まで進み，**App IDs** を選択する。  
+次ページの **Select a type** は該当するほうを選択する。
 
+**Register an App ID** では，これから公開するアプリの情報を入力していく。
+
+- Description: アプリの概要を入力（管理用なのでなんでもいい）
+- Bundle ID: Explicit を選択し，アプリの Bundle ID を入力
+
+**Capabilities** には，そのアプリがどんな機能を有するかを明示的に指定する必要がある。  
+実装しているのにチェックが入っていないなどが発覚するとリジェクトされる（かも）。
+
+すべて入力したら **Register** で App ID を登録する。
