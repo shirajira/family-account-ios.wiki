@@ -126,5 +126,5 @@ Expiration Date に記載の通り，有効期限は一年間である。
 次ページでは 2 で作成した App ID をプルダウンから選択する。  
 さらにその次のページでは 1 で作成した Certificate を選択する。
 
-最終ページでは Provisioning Profile Name を入力し，**Provisioning Profile** をダウンロードする。  
-ダウンロードしたファイルをダブルクリックすれば Xcode と紐づけることができる。
+最終ページでは **Provisioning Profile Name** を入力し，Provisioning Profile をダウンロードする。  
+ダウンロードしたファイルをダブルクリックして Xcode に紐づけすれば完了。
