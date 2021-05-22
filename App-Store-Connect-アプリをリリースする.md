@@ -118,3 +118,13 @@ Expiration Date に記載の通り，有効期限は一年間である。
 実装しているのにチェックが入っていないなどが発覚するとリジェクトされる（かも）。
 
 すべて入力したら **Register** で App ID を登録する。
+
+### **3. Provisioning Profile を作成する**
+
+**Certificates, Identifiers & Profiles -> Profiles -> Register a New Provisioning Profile** まで進み，**Distribution: App Store** を選択する。
+
+次ページでは 2 で作成した App ID をプルダウンから選択する。  
+さらにその次のページでは 1 で作成した Certificate を選択する。
+
+最終ページでは Provisioning Profile Name を入力し，**Provisioning Profile** をダウンロードする。  
+ダウンロードしたファイルをダブルクリックすれば Xcode と紐づけることができる。
