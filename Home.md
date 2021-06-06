@@ -45,6 +45,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[Xcode アセットを追加する]]
 - [[Xcode スプラッシュ画面を作成する]]
 - [[Xcode フォントを追加する]]
+- [[Xcode ショートカットキーを実装する]]
 
 ## **Swift Tips**
 
@@ -68,6 +69,7 @@ Each page in this wiki is written in ONLY Japanese.
 
 - [[App Store Connect アプリをリリースする]]
 - [[App Store Connect アプリをアップデートする]]
+- [[App Store Connect Beta 版を配信する]]
 
 ## **GitHub Tips**
 
