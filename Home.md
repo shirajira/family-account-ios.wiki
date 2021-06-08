@@ -70,6 +70,7 @@ Each page in this wiki is written in ONLY Japanese.
 - [[App Store Connect アプリをリリースする]]
 - [[App Store Connect アプリをアップデートする]]
 - [[App Store Connect Beta 版を配信する]]
+- [[App Store Connect ガイドライン更新情報 2021年6月]]
 
 ## **GitHub Tips**
 
