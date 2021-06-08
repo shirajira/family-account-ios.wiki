@@ -103,3 +103,10 @@ WWDC21 にて iOS 15 の情報が解禁された。
 >Expanded the Developer Code of Conduct to address additional developer trust and safety issues. New rules in this section require developer identity information to be accurate and up to date; make clear that manipulating any element of the App Store experience such as reviews and charts is not permitted; and that excessive customer reports about concerns with an app may be a factor in deciding whether the developer is complying with the Code of Conduct.
 
 デベロッパ行動規範を拡張したよ。
+
+## **所感**
+
+新設されたルールは 1.7 くらいで，あとはガイドラインが明確化されたというアップデートになっている。  
+審査に苦労していない人にとっては特に影響のない変更かと思います。
+
+みなさまのアプリが 4.2 でリジェクトされないことを願います。
