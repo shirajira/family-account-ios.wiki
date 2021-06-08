@@ -48,4 +48,5 @@ class XxxxxxViewController: UIViewController {
 - `action`: ショートカットキーの動作。`#selector` でメソッドを指定する
 - `discoverabilityTitle`: ヘルプに表示する文字列
 
-iOS，iPadOS などでは当該 ViewController 上で `command` キーを長押しすればヘルプが表示される親切仕様になっている。
+iOS，iPadOS などでは当該 ViewController 上で `command` キーを長押しすればヘルプが表示される親切仕様になっている。  
+ヘルプに表示する文字列は必要に応じてローカライズするとよいでしょう。
