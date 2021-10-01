@@ -20,8 +20,11 @@
 
 ### **0. Xcode のインストール**
 
-App Store からインストールしてください。  
+App Store または Apple Developer からインストールしてください。  
 容量でかいのでストレージの空き容量に注意されたし。
+
+Apple Developer  
+[Downloads - Apple Developer](https://developer.apple.com/download/all/)
 
 ### **1. プロジェクトの新規作成**
 
